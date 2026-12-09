@@ -2,7 +2,7 @@
 # state. A release moves it. There is no Python package here.
 [project]
 name = "ubi10-core"
-version = "1.1.0"
+version = "1.2.0"
 
 [tool.sdlc]
 repo-kinds = ["container-image"]
