@@ -1,5 +1,14 @@
+# The release's version, which sdlc's release commit requires the tree to
+# state. A release moves it. There is no Python package here.
+[project]
+name = "ubi10-core"
+version = "1.1.0"
+
 [tool.sdlc]
 repo-kinds = ["container-image"]
+# This file exists for sdlc, not for a package. Without this, a pyproject.toml
+# makes sdlc run the python stack instead of the container one.
+skip-stacks = ["python"]
 
 [tool.sdlc.image]
 # Written by crunchtools/sdlc's scripts/convert_repo.py: moved from the workflows.
