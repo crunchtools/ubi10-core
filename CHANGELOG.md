@@ -6,14 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-09
+
 ### Changed
 
 - ci.yml's `gate` job gains `id-token: write`, so sdlc's scott-rules check can ask the Ashigaru Desk whether Scott approved a fenced rule change (a2271).
 
-
 ### Fixed
 
 - `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+- `sdlc release` can cut a release again: a pyproject.toml now states the version (1.1.0) the release commit moves, and holds the sdlc settings sdlc.toml did, and ci.yml takes the work-item and includes inputs current sdlc sends when it dispatches a release (a2494).
 
 ## [1.1.0] - 2026-11-25
 
